@@ -1,0 +1,35 @@
+import time
+
+class ucan:
+    def __int__(self,ucak_tipi):
+        self,ucak_tip=ucak_tipi
+        self.konum=z
+    def __int__(self, ucak_tipi,f_sayisi):
+        self.ucak_tip = ucak_tipi
+        self.f_sayisi=f_sayisi
+        self.konum = 0
+
+    def havalan(self):
+        if self.konum()==0:
+           print(self.ucak_tipi+'yerden havalandı')
+        elif self.konum()<1000:
+            print(self.ucak_tipi + 'yükseliyor')
+        else:
+            print(self.ucak_tipi + "irtifada")
+        pass
+    def konum(self):
+        if self.konumz==0:
+            print(self.ucak_tipi + 'yerde')
+        elif self.konum()>1000:
+            print(self.ucak_tipi+'irtifada')
+        else:
+            print(self.ucak_tipi + "yükseliyor")
+    def alcal(self):
+        pass
+    def bombala(self):
+        if self.f_sayisi>0:
+        pass
+
+
+
+
